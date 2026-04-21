@@ -194,28 +194,6 @@ ZSO_ALV_REPORT.abap
 
 ---
 
-## 📄 License
-
-```
-MIT License
-
-Copyright (c) 2026 Anubhaba Swain
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
-```
-
----
-
 > 💡 **Tip:** Clone this repository, paste the `.abap` file into SE38 or Eclipse ADT, activate, and execute. No transports or custom objects beyond the program itself are required for a sandbox environment.
 
 ```
